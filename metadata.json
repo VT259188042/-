@@ -1,0 +1,5 @@
+{
+  "name": "AI Image Editor",
+  "description": "An application that allows users to edit images using simple text prompts. Users can upload a photo, type instructions like 'remove the background' or 'add a retro filter', and the app uses the Gemini 2.5 Flash Image model to generate the edited image.",
+  "requestFramePermissions": []
+}
